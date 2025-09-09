@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PhishIQ - AI-Powered Phishing Detector</title>
+</head>
+<body>
+  <h1>PhishIQ</h1>
+  <p>Paste your email or message below to check for phishing risks:</p>
+  <textarea id="inputText" rows="8" cols="50"></textarea><br>
+  <button onclick="checkPhishing()">Check for Phishing</button>
+  <div id="result"></div>
+
+  <script>
+    async function checkPhishing() {
+      const text = document.getElementById('inputText').value;
+      // Placeholder for actual GPT API call:
+      // You would send 'text' to your backend, which calls GPT and returns analysis.
+      // For now, let's show a fake response:
+      const fakeResponse = "Analysis result: This message looks suspicious due to urgent language and a link.";
+      document.getElementById('result').innerText = fakeResponse;
+    }
+  </script>
+</body>
+</html>
